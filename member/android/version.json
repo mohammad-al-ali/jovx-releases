@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2006",
-  "buildNumber": 2006,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2006/app.apk",
-  "sha256": "353db10e8d7dfc229d1687b9adbd163e5c386230d26f40e4d454c39f8004b712",
-  "sizeBytes": 69184121,
-  "notes": "Merge branch 'feat/member-account-feedback'",
-  "commit": "50341d2df0042d777e5d73990c0546c4a56b2e62"
+  "versionName": "0.17.88+2007",
+  "buildNumber": 2007,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2007/app.apk",
+  "sha256": "e1d98b551a92d72a5e0d981c97918f1abe66addb16aa20d20ee76b497adb36eb",
+  "sizeBytes": 69692237,
+  "notes": "Merge branch 'feat/member-ui-ux' (tested at 56737a1)",
+  "commit": "d5d2904870e0a3c8fb6377021f8fa65d68c26060"
 }
