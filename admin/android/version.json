@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1011",
-  "buildNumber": 1011,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1011/app.apk",
-  "sha256": "f97371cebe2ed2a67a9285f825190298d10580a850e3933c4d53377519afdd05",
+  "versionName": "0.12.101+1012",
+  "buildNumber": 1012,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1012/app.apk",
+  "sha256": "4b7619ba83b5556bb90b5bb8b54005d8a441822bfba6137cbdc8ff78501dbc54",
   "sizeBytes": 63567365,
-  "notes": "Merge origin/main into feat/admin-spring-login",
-  "commit": "7419749f0f8765a8d7d4309f312f966077486480"
+  "notes": "Merge origin/main into feat/member-ads",
+  "commit": "93ffb96243f5fe49a1e42efb57364e3273b90b6f"
 }
