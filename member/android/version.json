@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2008",
-  "buildNumber": 2008,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2008/app.apk",
-  "sha256": "e8e56435970321ada828711a896cd96c584deb56e8b5582e42a2ced27b6b6fe5",
+  "versionName": "0.17.88+2009",
+  "buildNumber": 2009,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2009/app.apk",
+  "sha256": "2e4909422d2069ed71a68bf414881963aee9594fb0956292162740214a5b4cdc",
   "sizeBytes": 69823053,
-  "notes": "Merge remote-tracking branch 'origin/main' into feat/member-ui-ux-tlv1jj",
-  "commit": "fecd20a79162c6ef1b641ff5e25f1b7700d7582c"
+  "notes": "Merge branch 'fix/nullable-required-contract'",
+  "commit": "8895ccf8b6980e8f3e462e98a1af7da98362c72b"
 }
