@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1009",
-  "buildNumber": 1009,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1009/app.apk",
-  "sha256": "b9c75c69669adb49d3f74b28704125b3faa0aeb5d44845c1baa8b44177a534f3",
-  "sizeBytes": 63108357,
-  "notes": "Merge branch 'fix/nullable-required-contract'",
-  "commit": "8895ccf8b6980e8f3e462e98a1af7da98362c72b"
+  "versionName": "0.12.101+1010",
+  "buildNumber": 1010,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1010/app.apk",
+  "sha256": "59c57188b9436bf9ce19dbd93bea3c9a56caafa687b940880c46c3a67b941e0c",
+  "sizeBytes": 63452677,
+  "notes": "Merge branch 'feat/partner-ratings-admin'",
+  "commit": "292567131b82c6a951da11f1a6d4a3775aed46a7"
 }
