@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1007",
-  "buildNumber": 1007,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1007/app.apk",
-  "sha256": "b62eae00ce098db50e58c2d26c8225808fe6c4888c2f84f030e39f7cea37de59",
-  "sizeBytes": 63108357,
-  "notes": "Merge branch 'feat/member-ui-ux' (tested at 56737a1)",
-  "commit": "d5d2904870e0a3c8fb6377021f8fa65d68c26060"
+  "versionName": "0.12.101+1008",
+  "buildNumber": 1008,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1008/app.apk",
+  "sha256": "1470f6fbd9f7db32f77d473297877c8e611a1856e843d1b7e64ea613e29ad291",
+  "sizeBytes": 63091973,
+  "notes": "Merge remote-tracking branch 'origin/main' into feat/member-ui-ux-tlv1jj",
+  "commit": "fecd20a79162c6ef1b641ff5e25f1b7700d7582c"
 }
