@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2010",
-  "buildNumber": 2010,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2010/app.apk",
-  "sha256": "61d157be51d2f7382fa107099581e3877257d012919732cc7134d8dc75aafeec",
-  "sizeBytes": 69970613,
-  "notes": "Merge branch 'feat/partner-ratings-admin'",
-  "commit": "292567131b82c6a951da11f1a6d4a3775aed46a7"
+  "versionName": "0.17.88+2012",
+  "buildNumber": 2012,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2012/app.apk",
+  "sha256": "66546b17b13c88ee1126f5047627ea797e60c888049772b795c2c0274ddf3950",
+  "sizeBytes": 70101577,
+  "notes": "Merge origin/main into feat/member-ads",
+  "commit": "93ffb96243f5fe49a1e42efb57364e3273b90b6f"
 }
