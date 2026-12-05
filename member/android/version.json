@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2013",
-  "buildNumber": 2013,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2013/app.apk",
-  "sha256": "4e38aa41665d8d1f4c3529c19218254e71de675097c9910bcb2416b6f40d1125",
+  "versionName": "0.17.88+2014",
+  "buildNumber": 2014,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2014/app.apk",
+  "sha256": "744bf28f272619f1248e17813e99361648e1c52d459b136e53313d3a7173be4e",
   "sizeBytes": 70117961,
-  "notes": "Merge branch 'feat/partner-tier-frames'",
-  "commit": "2991e2174616fa431ac405fce5dc95fb6e392253"
+  "notes": "Merge branch 'feat/home-savings-logo'",
+  "commit": "43e3cc8c0a551b3d74f75ee3923dea873c11e54f"
 }
