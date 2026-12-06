@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2018",
-  "buildNumber": 2018,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2018/app.apk",
-  "sha256": "cabf9dde038897d5d41e73fc412c857de9fa72fae51b9d23ea947024fba3e8cb",
+  "versionName": "0.17.88+2019",
+  "buildNumber": 2019,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2019/app.apk",
+  "sha256": "8fdcff7a6bbfb555a47f74bde90b5b52c52d648865244bd55495ae8217933e0f",
   "sizeBytes": 70232825,
-  "notes": "Merge branch 'feat/shared-cards'",
-  "commit": "6fa361995445b58c181f233916bd8070fb2d7433"
+  "notes": "fix(member): Arabic until the member picks a language",
+  "commit": "4663de07072a02976b9d8bcdfc10b358bdc3eede"
 }
