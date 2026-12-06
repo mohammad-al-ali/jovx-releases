@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2014",
-  "buildNumber": 2014,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2014/app.apk",
-  "sha256": "744bf28f272619f1248e17813e99361648e1c52d459b136e53313d3a7173be4e",
-  "sizeBytes": 70117961,
-  "notes": "Merge branch 'feat/home-savings-logo'",
-  "commit": "43e3cc8c0a551b3d74f75ee3923dea873c11e54f"
+  "versionName": "0.17.88+2016",
+  "buildNumber": 2016,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2016/app.apk",
+  "sha256": "2126bbba9d7505ac1365caec0efa5e6547a498dd4215c8c218274dff393d7841",
+  "sizeBytes": 70134345,
+  "notes": "Merge remote-tracking branch 'origin/main' into fix/ad-open-spring-partner",
+  "commit": "141b8ede3e8a84e782b241fc0c80a71a4f0edbbc"
 }
