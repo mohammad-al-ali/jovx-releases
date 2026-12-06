@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1012",
-  "buildNumber": 1012,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1012/app.apk",
-  "sha256": "4b7619ba83b5556bb90b5bb8b54005d8a441822bfba6137cbdc8ff78501dbc54",
-  "sizeBytes": 63567365,
-  "notes": "Merge origin/main into feat/member-ads",
-  "commit": "93ffb96243f5fe49a1e42efb57364e3273b90b6f"
+  "versionName": "0.12.101+1015",
+  "buildNumber": 1015,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1015/app.apk",
+  "sha256": "d7de7f7f6da6d56bf9f7c2e06ab3038970ecadb39766149ab4aa7e1833ed915f",
+  "sizeBytes": 64026117,
+  "notes": "Merge remote-tracking branch 'origin/main' into merge/admin-ads",
+  "commit": "597d8b502119b6bc4b50f6f831663f7ace771a7b"
 }
