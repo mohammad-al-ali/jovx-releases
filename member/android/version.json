@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2016",
-  "buildNumber": 2016,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2016/app.apk",
-  "sha256": "2126bbba9d7505ac1365caec0efa5e6547a498dd4215c8c218274dff393d7841",
-  "sizeBytes": 70134345,
-  "notes": "Merge remote-tracking branch 'origin/main' into fix/ad-open-spring-partner",
-  "commit": "141b8ede3e8a84e782b241fc0c80a71a4f0edbbc"
+  "versionName": "0.17.88+2017",
+  "buildNumber": 2017,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2017/app.apk",
+  "sha256": "0c7e8a9d62c916f56440432bbb2d473f77782b76ca63e48df32f8412b2d3a6c8",
+  "sizeBytes": 70232825,
+  "notes": "Merge feat/admin-store-categories into main",
+  "commit": "dbef7c075ad660a3dd01a1f61a98dd972b8eb72e"
 }
