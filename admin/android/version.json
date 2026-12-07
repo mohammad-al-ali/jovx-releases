@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1017",
-  "buildNumber": 1017,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1017/app.apk",
-  "sha256": "e5b7c18ecf73ba13102ce77a9122b34c4ba65e6ac2cf37c3d881c6d9c2b3bd74",
-  "sizeBytes": 64452345,
-  "notes": "Merge feat/admin-store-categories into main",
-  "commit": "dbef7c075ad660a3dd01a1f61a98dd972b8eb72e"
+  "versionName": "0.12.101+1020",
+  "buildNumber": 1020,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1020/app.apk",
+  "sha256": "d5c47826dec1759029ea100e59ecb9270605179c143078ae9a054a1bb9408a5b",
+  "sizeBytes": 64567033,
+  "notes": "feat(admin): add a partner through the Spring API",
+  "commit": "abe26b5905713e709a7d7474b6881a664dd81c63"
 }
