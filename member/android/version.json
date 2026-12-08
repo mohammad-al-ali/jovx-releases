@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2023",
-  "buildNumber": 2023,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2023/app.apk",
-  "sha256": "7533e38a7f775c03d6e8251b5f577eb7436477746ea5caeb5292059074891a20",
+  "versionName": "0.17.88+2024",
+  "buildNumber": 2024,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2024/app.apk",
+  "sha256": "2debdbf2288d9309855e657ba4d5647be74d45b6f195c43d8564fefa0111e93a",
   "sizeBytes": 70363929,
-  "notes": "Merge remote-tracking branch 'origin/main' into feat/member-family-spring",
-  "commit": "fb895b4b2049ca0f446af98025904f33569974a8"
+  "notes": "fix(admin): say what CARD_NOT_AVAILABLE means at the sale",
+  "commit": "4addbbd60e6fd9eeb2bdd6fb862baae1518a6781"
 }
