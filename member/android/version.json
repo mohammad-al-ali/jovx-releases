@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2021",
-  "buildNumber": 2021,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2021/app.apk",
-  "sha256": "b31f36286c1f8b0fc1f96798362f6a8d315849451759f0fe2c7656bcf0c556a7",
-  "sizeBytes": 70232825,
-  "notes": "feat(admin): partners list reads the Spring API, with activation of pending partners",
-  "commit": "de2388f1f823450cc41066f7e12c77defe5cee59"
+  "versionName": "0.17.88+2022",
+  "buildNumber": 2022,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2022/app.apk",
+  "sha256": "fc747587f0d9f33281c81d2bbb383097bf93321d31d0751a9f9e384405acaf5d",
+  "sizeBytes": 70249209,
+  "notes": "feat(member): points screen reads balance and history from the Spring API",
+  "commit": "fb5096b6984999aa59b15485405a9860a755b384"
 }
