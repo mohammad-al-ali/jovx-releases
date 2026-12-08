@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2022",
-  "buildNumber": 2022,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2022/app.apk",
-  "sha256": "fc747587f0d9f33281c81d2bbb383097bf93321d31d0751a9f9e384405acaf5d",
-  "sizeBytes": 70249209,
-  "notes": "feat(member): points screen reads balance and history from the Spring API",
-  "commit": "fb5096b6984999aa59b15485405a9860a755b384"
+  "versionName": "0.17.88+2023",
+  "buildNumber": 2023,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2023/app.apk",
+  "sha256": "7533e38a7f775c03d6e8251b5f577eb7436477746ea5caeb5292059074891a20",
+  "sizeBytes": 70363929,
+  "notes": "Merge remote-tracking branch 'origin/main' into feat/member-family-spring",
+  "commit": "fb895b4b2049ca0f446af98025904f33569974a8"
 }
