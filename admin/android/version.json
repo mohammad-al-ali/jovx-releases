@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1024",
-  "buildNumber": 1024,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1024/app.apk",
-  "sha256": "9f98a543c5f541580c31c75d03d42c06ad6c834c6175ed31a91726b7f00b6ce6",
+  "versionName": "0.12.101+1025",
+  "buildNumber": 1025,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1025/app.apk",
+  "sha256": "429fd3d8504fa7018133f80335c7c2450eee8d1360bab687a242c115309c86b0",
   "sizeBytes": 64171293,
-  "notes": "fix(admin): say what CARD_NOT_AVAILABLE means at the sale",
-  "commit": "4addbbd60e6fd9eeb2bdd6fb862baae1518a6781"
+  "notes": "Merge branch 'feat/member-green-cards' into integrate/2026-12-09",
+  "commit": "47c76792e145eac5c22c15429cf868650491bb04"
 }
