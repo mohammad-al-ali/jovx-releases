@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1025",
-  "buildNumber": 1025,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1025/app.apk",
-  "sha256": "429fd3d8504fa7018133f80335c7c2450eee8d1360bab687a242c115309c86b0",
+  "versionName": "0.12.101+1026",
+  "buildNumber": 1026,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1026/app.apk",
+  "sha256": "cdeecde98181cb9e6603dc6a2fe4379d1c1d8c583ceda029902fbd783e481c60",
   "sizeBytes": 64171293,
-  "notes": "Merge branch 'feat/member-green-cards' into integrate/2026-12-09",
-  "commit": "47c76792e145eac5c22c15429cf868650491bb04"
+  "notes": "docs(migration-map): product favourites are on Spring, V36 pending",
+  "commit": "7277fb5040377a173838cf0198c50b2827535a11"
 }
