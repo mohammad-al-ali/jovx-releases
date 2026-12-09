@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2025",
-  "buildNumber": 2025,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2025/app.apk",
-  "sha256": "eb80edf9c4615b9acdb2aba3e3c594f44869fa2d1cc9e3db4987e4c1fe48b537",
-  "sizeBytes": 69493949,
-  "notes": "Merge branch 'feat/member-green-cards' into integrate/2026-12-09",
-  "commit": "47c76792e145eac5c22c15429cf868650491bb04"
+  "versionName": "0.17.88+2026",
+  "buildNumber": 2026,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2026/app.apk",
+  "sha256": "8b726e72dc709f964421617016de5a078dba4626723e8692afd093ed99c187e5",
+  "sizeBytes": 69526717,
+  "notes": "docs(migration-map): product favourites are on Spring, V36 pending",
+  "commit": "7277fb5040377a173838cf0198c50b2827535a11"
 }
