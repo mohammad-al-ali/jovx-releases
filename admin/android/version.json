@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1026",
-  "buildNumber": 1026,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1026/app.apk",
-  "sha256": "cdeecde98181cb9e6603dc6a2fe4379d1c1d8c583ceda029902fbd783e481c60",
+  "versionName": "0.12.101+1027",
+  "buildNumber": 1027,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1027/app.apk",
+  "sha256": "8e4ab1ed2ba060a5275d2b3d4b239747072b46af3322816ed83d55ce36e47076",
   "sizeBytes": 64171293,
-  "notes": "docs(migration-map): product favourites are on Spring, V36 pending",
-  "commit": "7277fb5040377a173838cf0198c50b2827535a11"
+  "notes": "docs(migration-map): V36 and V37 are applied to production",
+  "commit": "86d774452fe3344ec43a57b200a8f1ea4d86c334"
 }
