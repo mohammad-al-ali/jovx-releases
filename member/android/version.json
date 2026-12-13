@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2029",
-  "buildNumber": 2029,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2029/app.apk",
-  "sha256": "4e7340597f8f198bd0dd8e11d857d0df775f0be9c36902da542a23b438fd0771",
-  "sizeBytes": 70039591,
-  "notes": "feat(member-ads): swipeable auto-rotating ad carousel on Store and Partners list, like Home",
-  "commit": "5b2129839cb742643acd75cb3bef4b498b7429b0"
+  "versionName": "0.17.88+2031",
+  "buildNumber": 2031,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2031/app.apk",
+  "sha256": "a03c9b2f75508f06005c32360872a120d68e671d71dff1778912357dee495d4e",
+  "sizeBytes": 70154279,
+  "notes": "Merge remote-tracking branch 'origin/main' into feat/renewal-whatsapp-contact",
+  "commit": "81049d06d527888383befb0fa89e76cb95deef54"
 }
