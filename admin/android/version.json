@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1027",
-  "buildNumber": 1027,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1027/app.apk",
-  "sha256": "8e4ab1ed2ba060a5275d2b3d4b239747072b46af3322816ed83d55ce36e47076",
-  "sizeBytes": 64171293,
-  "notes": "docs(migration-map): V36 and V37 are applied to production",
-  "commit": "86d774452fe3344ec43a57b200a8f1ea4d86c334"
+  "versionName": "0.12.101+1028",
+  "buildNumber": 1028,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1028/app.apk",
+  "sha256": "928208f3a2b2a250883509f3f7b500a9d458ff66f23248fca62ef8dc471c95e2",
+  "sizeBytes": 64733033,
+  "notes": "test: keep the logout and role-isolation tests in step with the merged biometric lock and family sign-in",
+  "commit": "0d9f22e48c336d3068ac060695c611be289e22be"
 }
