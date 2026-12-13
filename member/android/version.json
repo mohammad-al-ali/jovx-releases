@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2031",
-  "buildNumber": 2031,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2031/app.apk",
-  "sha256": "a03c9b2f75508f06005c32360872a120d68e671d71dff1778912357dee495d4e",
-  "sizeBytes": 70154279,
-  "notes": "Merge remote-tracking branch 'origin/main' into feat/renewal-whatsapp-contact",
-  "commit": "81049d06d527888383befb0fa89e76cb95deef54"
+  "versionName": "0.17.88+2033",
+  "buildNumber": 2033,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2033/app.apk",
+  "sha256": "7e04504225745dd3018f87ab69d4d3875483acfe874bda8a35faa49849da3e71",
+  "sizeBytes": 70137895,
+  "notes": "Merge branch 'feat/partners-tier-sections' into HEAD",
+  "commit": "74cbed191057c60c1210df99c19b186a2104428f"
 }
