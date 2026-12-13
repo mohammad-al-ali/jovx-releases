@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2027",
-  "buildNumber": 2027,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2027/app.apk",
-  "sha256": "b57a923796450c74e1a6118eba463a66333ab7f7d6b9fa519bff3be1b49125ac",
-  "sizeBytes": 69526717,
-  "notes": "docs(migration-map): V36 and V37 are applied to production",
-  "commit": "86d774452fe3344ec43a57b200a8f1ea4d86c334"
+  "versionName": "0.17.88+2028",
+  "buildNumber": 2028,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2028/app.apk",
+  "sha256": "3bf1f448513f7503e0cbff066aac872e350794f507fe5dd2923e65d9c53ad76b",
+  "sizeBytes": 70039591,
+  "notes": "test: keep the logout and role-isolation tests in step with the merged biometric lock and family sign-in",
+  "commit": "0d9f22e48c336d3068ac060695c611be289e22be"
 }
