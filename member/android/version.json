@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2028",
-  "buildNumber": 2028,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2028/app.apk",
-  "sha256": "3bf1f448513f7503e0cbff066aac872e350794f507fe5dd2923e65d9c53ad76b",
+  "versionName": "0.17.88+2029",
+  "buildNumber": 2029,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2029/app.apk",
+  "sha256": "4e7340597f8f198bd0dd8e11d857d0df775f0be9c36902da542a23b438fd0771",
   "sizeBytes": 70039591,
-  "notes": "test: keep the logout and role-isolation tests in step with the merged biometric lock and family sign-in",
-  "commit": "0d9f22e48c336d3068ac060695c611be289e22be"
+  "notes": "feat(member-ads): swipeable auto-rotating ad carousel on Store and Partners list, like Home",
+  "commit": "5b2129839cb742643acd75cb3bef4b498b7429b0"
 }
