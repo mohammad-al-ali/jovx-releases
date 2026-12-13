@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1031",
-  "buildNumber": 1031,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1031/app.apk",
-  "sha256": "9de7eadc33a17c61a2f2abea76052fa9edd76fa756bea0922752a492f88a972e",
-  "sizeBytes": 64831341,
-  "notes": "Merge remote-tracking branch 'origin/main' into feat/renewal-whatsapp-contact",
-  "commit": "81049d06d527888383befb0fa89e76cb95deef54"
+  "versionName": "0.12.101+1032",
+  "buildNumber": 1032,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1032/app.apk",
+  "sha256": "ecebb8fe75bf9614b86b448c910fdbf725cafa5547e0d0922ada74d0273027d7",
+  "sizeBytes": 64995177,
+  "notes": "Merge remote-tracking branch 'origin/main' into feat/admin-support-spring",
+  "commit": "10cb2c70f134662df665a2ad07e55d39d236db29"
 }
