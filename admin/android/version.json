@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1032",
-  "buildNumber": 1032,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1032/app.apk",
-  "sha256": "ecebb8fe75bf9614b86b448c910fdbf725cafa5547e0d0922ada74d0273027d7",
+  "versionName": "0.12.101+1034",
+  "buildNumber": 1034,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1034/app.apk",
+  "sha256": "54143cad40d6f8f5cf038196f22d6d967fcc402f38dc4a751751e29d3015aaab",
   "sizeBytes": 64995177,
-  "notes": "Merge remote-tracking branch 'origin/main' into feat/admin-support-spring",
-  "commit": "10cb2c70f134662df665a2ad07e55d39d236db29"
+  "notes": "docs: handoff records the state at the push to main",
+  "commit": "e7890652ccc8572b2b58083b73529324ae75fac6"
 }
