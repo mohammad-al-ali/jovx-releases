@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2034",
-  "buildNumber": 2034,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2034/app.apk",
-  "sha256": "f4409f0fcf40f0c949b70efb3ccbfdf2409c8b8a792a82ebc08d0c063708f1b2",
+  "versionName": "0.17.88+2035",
+  "buildNumber": 2035,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2035/app.apk",
+  "sha256": "0b2e2ccf1a03c80f91ebdcede84735025583e6fcc95ccfd4d2e606a606830927",
   "sizeBytes": 69547151,
-  "notes": "docs: handoff records the state at the push to main",
-  "commit": "e7890652ccc8572b2b58083b73529324ae75fac6"
+  "notes": "fix(member-update): continue a download instead of starting again; one clear action per stage",
+  "commit": "fc384d88ce2bec7b7a336a3ec8d03dd4b32a752a"
 }
