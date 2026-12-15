@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2037",
-  "buildNumber": 2037,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2037/app.apk",
-  "sha256": "6e54dda134d3b51670766e26ab1c695579cf90336a93cae7aedd519982f8da41",
-  "sizeBytes": 69678291,
-  "notes": "docs: handoff records the push of the Store work to main",
-  "commit": "5b9e2d5d4352bf72fab09f918bd2d4d9fb2b9d21"
+  "versionName": "0.17.88+2038",
+  "buildNumber": 2038,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2038/app.apk",
+  "sha256": "b1bca023e34c37ad50e839d0212842481940a6fc7f561427392deda480f9cea2",
+  "sizeBytes": 69727515,
+  "notes": "feat(member): one top bar with the account and notifications icons on every member page",
+  "commit": "c51c2a3c61182709fa07b45cdbad33ca43244847"
 }
