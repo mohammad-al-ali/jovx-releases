@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2035",
-  "buildNumber": 2035,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2035/app.apk",
-  "sha256": "0b2e2ccf1a03c80f91ebdcede84735025583e6fcc95ccfd4d2e606a606830927",
-  "sizeBytes": 69547151,
-  "notes": "fix(member-update): continue a download instead of starting again; one clear action per stage",
-  "commit": "fc384d88ce2bec7b7a336a3ec8d03dd4b32a752a"
+  "versionName": "0.17.88+2036",
+  "buildNumber": 2036,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2036/app.apk",
+  "sha256": "cbafd6b65c2a113ff83f8a3f91e8e8b830df096abee0d06e476736e78239d0fe",
+  "sizeBytes": 69579931,
+  "notes": "docs: handoff records the distance capsule and map merges",
+  "commit": "8db402b42a92cb3d698a4bae607969b01e02f3d1"
 }
