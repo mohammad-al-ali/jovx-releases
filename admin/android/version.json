@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1034",
-  "buildNumber": 1034,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1034/app.apk",
-  "sha256": "54143cad40d6f8f5cf038196f22d6d967fcc402f38dc4a751751e29d3015aaab",
+  "versionName": "0.12.101+1037",
+  "buildNumber": 1037,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1037/app.apk",
+  "sha256": "df938d30020667f5c58ad71b296e80e6765f07866b0f4597df7b9a9bed7a9188",
   "sizeBytes": 64995177,
-  "notes": "docs: handoff records the state at the push to main",
-  "commit": "e7890652ccc8572b2b58083b73529324ae75fac6"
+  "notes": "docs: handoff records the push of the Store work to main",
+  "commit": "5b9e2d5d4352bf72fab09f918bd2d4d9fb2b9d21"
 }
