@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2040",
-  "buildNumber": 2040,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2040/app.apk",
-  "sha256": "0b70fd1258231e230ab52069be42b3620cdb67dd4cebcfbc5ac0e0e6d5e86b2f",
-  "sizeBytes": 69924055,
-  "notes": "fix(notifications): reliability fixes for push delivery, counts and the inbox",
-  "commit": "f793685a66aaf751d0b31272481d76ebd80305f5"
+  "versionName": "0.17.88+2041",
+  "buildNumber": 2041,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2041/app.apk",
+  "sha256": "5dfa9456c8a29319814ce2baafa55841adb9e051310272fa80b78f4e4135a239",
+  "sizeBytes": 69776531,
+  "notes": "Merge branch 'feat/member-card-claim-app' into integrate/2026-12-16-store-card",
+  "commit": "90b87951b6f3e1aab50026c03d7440482c771c75"
 }
