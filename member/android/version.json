@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2043",
-  "buildNumber": 2043,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2043/app.apk",
-  "sha256": "243f386bc2be8eca21391b09bf4496ffbbc44590e2e2e8c87cef3f3e5e023512",
+  "versionName": "0.17.88+2044",
+  "buildNumber": 2044,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2044/app.apk",
+  "sha256": "7963ef889d128deb84cca95667a4e53c01d332461796bcebe3c2927f109d0aea",
   "sizeBytes": 69776531,
-  "notes": "Merge origin/main into integrate/partner-contact-phone",
-  "commit": "d73f891811ad9dc2f64cb21a12068488b6697401"
+  "notes": "feat(member): the account button sits in the right corner of every top bar, the bell stays at the end",
+  "commit": "330091bea9d0a7eb00bf5a5a8488adb140f6cb7a"
 }
