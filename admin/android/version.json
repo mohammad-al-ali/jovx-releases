@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1042",
-  "buildNumber": 1042,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1042/app.apk",
-  "sha256": "3c14aa5156d56a27cc280d3979fcec28211eee32acf36dec6c7f09e070d5e00f",
-  "sizeBytes": 64618161,
-  "notes": "fix(migrations): V42 admin notifications can be applied twice without error",
-  "commit": "d466b1fbbe9a24e100ecb26019d331c874cdeba4"
+  "versionName": "0.12.101+1043",
+  "buildNumber": 1043,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1043/app.apk",
+  "sha256": "a914972cf7b97bd9dd112208d5cef1c452ef275ac7bfcf0fecba8086ed95b5e6",
+  "sizeBytes": 64716465,
+  "notes": "Merge origin/main into integrate/partner-contact-phone",
+  "commit": "d73f891811ad9dc2f64cb21a12068488b6697401"
 }
