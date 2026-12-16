@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1038",
-  "buildNumber": 1038,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1038/app.apk",
-  "sha256": "1a67ae5c76a715fde672aa7e1eafc57f1174d85a857ce431ce1fe40b60b059ce",
-  "sizeBytes": 64995177,
-  "notes": "feat(member): one top bar with the account and notifications icons on every member page",
-  "commit": "c51c2a3c61182709fa07b45cdbad33ca43244847"
+  "versionName": "0.12.101+1042",
+  "buildNumber": 1042,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1042/app.apk",
+  "sha256": "3c14aa5156d56a27cc280d3979fcec28211eee32acf36dec6c7f09e070d5e00f",
+  "sizeBytes": 64618161,
+  "notes": "fix(migrations): V42 admin notifications can be applied twice without error",
+  "commit": "d466b1fbbe9a24e100ecb26019d331c874cdeba4"
 }
