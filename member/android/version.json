@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2039",
-  "buildNumber": 2039,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2039/app.apk",
-  "sha256": "0dbe57bae340be56c57ca8eea566b34a0961a6f11b3502050fb7df990cd1e470",
+  "versionName": "0.17.88+2040",
+  "buildNumber": 2040,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2040/app.apk",
+  "sha256": "0b70fd1258231e230ab52069be42b3620cdb67dd4cebcfbc5ac0e0e6d5e86b2f",
   "sizeBytes": 69924055,
-  "notes": "Merge feat/member-family-experience into integrate/card-and-family",
-  "commit": "b2e6478df30544f35521de63faba5ae4b49b67e8"
+  "notes": "fix(notifications): reliability fixes for push delivery, counts and the inbox",
+  "commit": "f793685a66aaf751d0b31272481d76ebd80305f5"
 }
