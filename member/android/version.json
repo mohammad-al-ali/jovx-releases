@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2045",
-  "buildNumber": 2045,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2045/app.apk",
-  "sha256": "1513abc50edb2f5cba6bbbe6b4b9c8f1f859e35ad425cd53c8a5c1f6bde2b4e7",
-  "sizeBytes": 69776307,
-  "notes": "ci: build both apps as debug APKs on branches and pull requests",
-  "commit": "fb54b10749e2addcdf9e2042d5664bd0177423cd"
+  "versionName": "0.17.88+2046",
+  "buildNumber": 2046,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2046/app.apk",
+  "sha256": "d1769d0e2f93b83146f7f430d19ecbc11be5097d7391779e0252a5f17f54e353",
+  "sizeBytes": 69841795,
+  "notes": "Merge remote-tracking branch 'origin/main' into integrate/2026-12-17-family",
+  "commit": "fb124219e53216a06f601666048484ea953d9f15"
 }
