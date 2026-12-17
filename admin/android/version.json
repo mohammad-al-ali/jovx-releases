@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1043",
-  "buildNumber": 1043,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1043/app.apk",
-  "sha256": "a914972cf7b97bd9dd112208d5cef1c452ef275ac7bfcf0fecba8086ed95b5e6",
-  "sizeBytes": 64716465,
-  "notes": "Merge origin/main into integrate/partner-contact-phone",
-  "commit": "d73f891811ad9dc2f64cb21a12068488b6697401"
+  "versionName": "0.12.101+1045",
+  "buildNumber": 1045,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1045/app.apk",
+  "sha256": "f6947bbee06e8a00ac35f1801839ce20a42f9dd813491e145de5a2bff237548c",
+  "sizeBytes": 64716601,
+  "notes": "ci: build both apps as debug APKs on branches and pull requests",
+  "commit": "fb54b10749e2addcdf9e2042d5664bd0177423cd"
 }
