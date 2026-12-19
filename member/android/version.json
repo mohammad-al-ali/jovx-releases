@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2046",
-  "buildNumber": 2046,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2046/app.apk",
-  "sha256": "d1769d0e2f93b83146f7f430d19ecbc11be5097d7391779e0252a5f17f54e353",
-  "sizeBytes": 69841795,
-  "notes": "Merge remote-tracking branch 'origin/main' into integrate/2026-12-17-family",
-  "commit": "fb124219e53216a06f601666048484ea953d9f15"
+  "versionName": "0.17.88+2047",
+  "buildNumber": 2047,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2047/app.apk",
+  "sha256": "f837a2ac20c52ad0a3df911b9926e57ee83069cdaba10acf333ee5516f67128f",
+  "sizeBytes": 69677791,
+  "notes": "feat(notifications): simple member inbox with savings and points, one admin notifications screen",
+  "commit": "08fdc19e4a0063e5458e74405ce7eaf8966999ee"
 }
