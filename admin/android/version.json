@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1047",
-  "buildNumber": 1047,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1047/app.apk",
-  "sha256": "2a2bbd7c25a4f72e59ecc65fd02de735a0d435d5205bc4e551e2c1c39509b385",
+  "versionName": "0.12.101+1048",
+  "buildNumber": 1048,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1048/app.apk",
+  "sha256": "6e8a5b1f590c151da8c169dd0ad033d0acad7b0fa7e989c93c7ea2198071bc3b",
   "sizeBytes": 64732877,
-  "notes": "feat(notifications): simple member inbox with savings and points, one admin notifications screen",
-  "commit": "08fdc19e4a0063e5458e74405ce7eaf8966999ee"
+  "notes": "feat(member): «احصل على البطاقة» on scratch-and-win opens WhatsApp to the staff",
+  "commit": "a8c59b242b90bd4cbddd8e6f0b9969cefff4251f"
 }
