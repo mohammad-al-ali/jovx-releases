@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2049",
-  "buildNumber": 2049,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2049/app.apk",
-  "sha256": "2fe272f92edfe9c0cee259c8b33e8ffd3174d934a206dd005ca12600b67e67cd",
-  "sizeBytes": 69694171,
-  "notes": "feat(notifications): member inbox reads the flat feed; no points sentence for a sale without points",
-  "commit": "440cbf415718d87bfc7647cc02193e253ff6b482"
+  "versionName": "0.17.88+2050",
+  "buildNumber": 2050,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2050/app.apk",
+  "sha256": "02028af388c9354321f9b16480925bbbe7f629b2d8821a820db2cfb7c91821a1",
+  "sizeBytes": 68510739,
+  "notes": "feat(partner): shell, point of sale, wallet and top-up WhatsApp on the Spring API (slices 2-3)",
+  "commit": "c5b35bbd2e9880bc432c4da48b0b014bbf9c2dab"
 }
