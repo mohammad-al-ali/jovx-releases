@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1048",
-  "buildNumber": 1048,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1048/app.apk",
-  "sha256": "6e8a5b1f590c151da8c169dd0ad033d0acad7b0fa7e989c93c7ea2198071bc3b",
+  "versionName": "0.12.101+1050",
+  "buildNumber": 1050,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1050/app.apk",
+  "sha256": "67aeca65b86dec7676a3a7c66d2c31c11093d8541be1aea60e86252707e24150",
   "sizeBytes": 64732877,
-  "notes": "feat(member): «احصل على البطاقة» on scratch-and-win opens WhatsApp to the staff",
-  "commit": "a8c59b242b90bd4cbddd8e6f0b9969cefff4251f"
+  "notes": "feat(partner): shell, point of sale, wallet and top-up WhatsApp on the Spring API (slices 2-3)",
+  "commit": "c5b35bbd2e9880bc432c4da48b0b014bbf9c2dab"
 }
