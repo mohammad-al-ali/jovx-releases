@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2052",
-  "buildNumber": 2052,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2052/app.apk",
-  "sha256": "21089e0ea66dd0ad848226ea9b6df7c31e1726896d2572754fe4a82684348a63",
-  "sizeBytes": 69569128,
-  "notes": "feat(partner): product points are required, filled from the price and can only be raised",
-  "commit": "6c6000a89091054685ba837b25618da4fe6f8781"
+  "versionName": "0.17.88+2053",
+  "buildNumber": 2053,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2053/app.apk",
+  "sha256": "b91309b1a1f0d483e9f95ca3d16095444f448e29bd647d6ababce90ef4fcf542",
+  "sizeBytes": 69667496,
+  "notes": "feat(admin): review store logos — approve, or refuse with a reason",
+  "commit": "6612608cdebb08bdb73993fe9f6531867b5e4325"
 }
