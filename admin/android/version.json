@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1050",
-  "buildNumber": 1050,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1050/app.apk",
-  "sha256": "67aeca65b86dec7676a3a7c66d2c31c11093d8541be1aea60e86252707e24150",
+  "versionName": "0.12.101+1051",
+  "buildNumber": 1051,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1051/app.apk",
+  "sha256": "9138ee15c7314cfab9049939edac09b9356f7abcee1bea2ebf8d6f06797706d4",
   "sizeBytes": 64732877,
-  "notes": "feat(partner): shell, point of sale, wallet and top-up WhatsApp on the Spring API (slices 2-3)",
-  "commit": "c5b35bbd2e9880bc432c4da48b0b014bbf9c2dab"
+  "notes": "feat(partner): unified notifications, wired contact phone and ratings, products page redesign, dead-code cleanup",
+  "commit": "adf9ca758a6cc181af0dc25fe9b50e5c436157c8"
 }
