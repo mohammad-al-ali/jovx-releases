@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1051",
-  "buildNumber": 1051,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1051/app.apk",
-  "sha256": "9138ee15c7314cfab9049939edac09b9356f7abcee1bea2ebf8d6f06797706d4",
-  "sizeBytes": 64732877,
-  "notes": "feat(partner): unified notifications, wired contact phone and ratings, products page redesign, dead-code cleanup",
-  "commit": "adf9ca758a6cc181af0dc25fe9b50e5c436157c8"
+  "versionName": "0.12.101+1053",
+  "buildNumber": 1053,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1053/app.apk",
+  "sha256": "933a7c0c4c5fc5ef4b431b7ea92fa8ba7703a04ac3caedcdbc27988aeb00c261",
+  "sizeBytes": 64847701,
+  "notes": "feat(admin): review store logos — approve, or refuse with a reason",
+  "commit": "6612608cdebb08bdb73993fe9f6531867b5e4325"
 }
