@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2054",
-  "buildNumber": 2054,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2054/app.apk",
-  "sha256": "4256d31e11acf567dd9af24b90177c52bdcd7fa80f045fe63f4d91f44fc3c3f2",
+  "versionName": "0.17.88+2056",
+  "buildNumber": 2056,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2056/app.apk",
+  "sha256": "8144a70c5260d1330ec44324965a13cdec48da6a200c6ae6c355773e719f0341",
   "sizeBytes": 69897404,
-  "notes": "Merge pull request #2 from mohammad-al-ali/release/2026-12-23",
-  "commit": "d7416fb579b7f8adca131fa0cc03f6ef920b238a"
+  "notes": "Merge pull request #3 from mohammad-al-ali/release/2026-12-24",
+  "commit": "8c69a453fe05e1dfcb723839f54bd28a35661431"
 }
