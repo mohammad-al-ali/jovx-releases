@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2051",
-  "buildNumber": 2051,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2051/app.apk",
-  "sha256": "81b3275c2072b9d94bd4faa3c9aaa524cfafde18446ac1991cbb1cdee0a22eb9",
+  "versionName": "0.17.88+2052",
+  "buildNumber": 2052,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2052/app.apk",
+  "sha256": "21089e0ea66dd0ad848226ea9b6df7c31e1726896d2572754fe4a82684348a63",
   "sizeBytes": 69569128,
-  "notes": "feat(partner): unified notifications, wired contact phone and ratings, products page redesign, dead-code cleanup",
-  "commit": "adf9ca758a6cc181af0dc25fe9b50e5c436157c8"
+  "notes": "feat(partner): product points are required, filled from the price and can only be raised",
+  "commit": "6c6000a89091054685ba837b25618da4fe6f8781"
 }
