@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2053",
-  "buildNumber": 2053,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2053/app.apk",
-  "sha256": "b91309b1a1f0d483e9f95ca3d16095444f448e29bd647d6ababce90ef4fcf542",
-  "sizeBytes": 69667496,
-  "notes": "feat(admin): review store logos — approve, or refuse with a reason",
-  "commit": "6612608cdebb08bdb73993fe9f6531867b5e4325"
+  "versionName": "0.17.88+2054",
+  "buildNumber": 2054,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2054/app.apk",
+  "sha256": "4256d31e11acf567dd9af24b90177c52bdcd7fa80f045fe63f4d91f44fc3c3f2",
+  "sizeBytes": 69897404,
+  "notes": "Merge pull request #2 from mohammad-al-ali/release/2026-12-23",
+  "commit": "d7416fb579b7f8adca131fa0cc03f6ef920b238a"
 }
