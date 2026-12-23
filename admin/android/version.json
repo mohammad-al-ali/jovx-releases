@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1055",
-  "buildNumber": 1055,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1055/app.apk",
-  "sha256": "068e722a7aeff705656fdbf31a0cfe50a8ddf3d450395c358137303320ed8d69",
+  "versionName": "0.12.101+1056",
+  "buildNumber": 1056,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1056/app.apk",
+  "sha256": "0d8b9cecc6ac97562491a67d0fbb214140839702344d66c21758c68539b0cc61",
   "sizeBytes": 65125527,
-  "notes": "Merge origin/main into the Admin cleanup (phases 1 and 2, in-app update parity)",
-  "commit": "de5857379d1adb08773a1418a953b8e355bea93b"
+  "notes": "Merge pull request #3 from mohammad-al-ali/release/2026-12-24",
+  "commit": "8c69a453fe05e1dfcb723839f54bd28a35661431"
 }
