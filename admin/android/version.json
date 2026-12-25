@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1057",
-  "buildNumber": 1057,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1057/app.apk",
-  "sha256": "b58288cb524ba2b28365ae83e84b1f9b7e990ee6d66acecf8ced3204e6be56e5",
-  "sizeBytes": 65256207,
-  "notes": "Merge remote-tracking branch 'origin/main' into feat/admin-product-review",
-  "commit": "80a30b18d9c58c764e641c7a40edf69ee8d9acff"
+  "versionName": "0.12.101+1058",
+  "buildNumber": 1058,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1058/app.apk",
+  "sha256": "61e601647017df43d3475dbd161bfbcc4d2ac9221bd9fd5a4366209f89363320",
+  "sizeBytes": 65305515,
+  "notes": "Merge pull request #4 from mohammad-al-ali/feat/product-page-layout",
+  "commit": "0784b5e186820e3d27e20b9df3e428a3e1608bbb"
 }
