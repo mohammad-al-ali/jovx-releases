@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2058",
-  "buildNumber": 2058,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2058/app.apk",
-  "sha256": "85fc87ed8b1e1cc861ec8f6b71c54339aa5b9e6780187dadb093adf21e6b83eb",
-  "sizeBytes": 69804348,
-  "notes": "Merge pull request #4 from mohammad-al-ali/feat/product-page-layout",
-  "commit": "0784b5e186820e3d27e20b9df3e428a3e1608bbb"
+  "versionName": "0.17.88+2059",
+  "buildNumber": 2059,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2059/app.apk",
+  "sha256": "07660b03de591b212016b7968313a89e2239fc4bc999373a795633f845944fda",
+  "sizeBytes": 70034104,
+  "notes": "Merge pull request #5 from mohammad-al-ali/feat/member-cart",
+  "commit": "ad32df07cbbbc87c68ca91b1c5ca8818e962a062"
 }
