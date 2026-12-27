@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1058",
-  "buildNumber": 1058,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1058/app.apk",
-  "sha256": "61e601647017df43d3475dbd161bfbcc4d2ac9221bd9fd5a4366209f89363320",
-  "sizeBytes": 65305515,
-  "notes": "Merge pull request #4 from mohammad-al-ali/feat/product-page-layout",
-  "commit": "0784b5e186820e3d27e20b9df3e428a3e1608bbb"
+  "versionName": "0.12.101+1059",
+  "buildNumber": 1059,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1059/app.apk",
+  "sha256": "319444a4d313ab25a0ecebeecd79f29bedb1bd2578d9a75fa89fe77276a6d5cd",
+  "sizeBytes": 67158687,
+  "notes": "Merge pull request #5 from mohammad-al-ali/feat/member-cart",
+  "commit": "ad32df07cbbbc87c68ca91b1c5ca8818e962a062"
 }
