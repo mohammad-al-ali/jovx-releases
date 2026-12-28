@@ -1,11 +1,11 @@
 {
   "app": "member",
   "platform": "android",
-  "versionName": "0.17.88+2059",
-  "buildNumber": 2059,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2059/app.apk",
-  "sha256": "07660b03de591b212016b7968313a89e2239fc4bc999373a795633f845944fda",
-  "sizeBytes": 70034104,
-  "notes": "Merge pull request #5 from mohammad-al-ali/feat/member-cart",
-  "commit": "ad32df07cbbbc87c68ca91b1c5ca8818e962a062"
+  "versionName": "0.17.88+2060",
+  "buildNumber": 2060,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/member-2060/app.apk",
+  "sha256": "8092f8c3e7bbd7a8c4a286016a97a6e8f85877220addbf6ecc2126201f915a3b",
+  "sizeBytes": 70050488,
+  "notes": "Merge pull request #6 from mohammad-al-ali/test/green-suites",
+  "commit": "a21bdb8dae07e4ebee85dced4deee5446ab0afaa"
 }
