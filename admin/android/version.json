@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1060",
-  "buildNumber": 1060,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1060/app.apk",
-  "sha256": "8eb54bb95e9f533b62485b342c1aced9a32595890d59954526ac15d162517396",
-  "sizeBytes": 67158687,
-  "notes": "Merge pull request #6 from mohammad-al-ali/test/green-suites",
-  "commit": "a21bdb8dae07e4ebee85dced4deee5446ab0afaa"
+  "versionName": "0.12.101+1061",
+  "buildNumber": 1061,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1061/app.apk",
+  "sha256": "c6e440ce942c37592488a345be5aac95ed06158da1324240a26a293eb88a2292",
+  "sizeBytes": 67077063,
+  "notes": "Merge pull request #7 from mohammad-al-ali/feat/admin-ux-edits",
+  "commit": "5d34ba73eff2381deae02479d626355de5961ffb"
 }
