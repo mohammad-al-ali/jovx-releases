@@ -1,11 +1,11 @@
 {
   "app": "admin",
   "platform": "android",
-  "versionName": "0.12.101+1061",
-  "buildNumber": 1061,
-  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1061/app.apk",
-  "sha256": "c6e440ce942c37592488a345be5aac95ed06158da1324240a26a293eb88a2292",
-  "sizeBytes": 67077063,
-  "notes": "Merge pull request #7 from mohammad-al-ali/feat/admin-ux-edits",
-  "commit": "5d34ba73eff2381deae02479d626355de5961ffb"
+  "versionName": "1.0.0+1062",
+  "buildNumber": 1062,
+  "url": "https://github.com/mohammad-al-ali/jovx-releases/releases/download/admin-1062/app.apk",
+  "sha256": "77e87ccd01549fc89c1d117bebc52b59cc54494a128ac2f5f887daa1b504748d",
+  "sizeBytes": 67191867,
+  "notes": "Merge pull request #10 from mohammad-al-ali/feat/next-update",
+  "commit": "25b77e702d6cc399e05ee3208e95bb1f71a71fc2"
 }
